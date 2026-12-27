@@ -1,40 +1,32 @@
-# Omar Ayman Ali
+<a href="https://omar-ayman-ali.github.io/"><img src="assets/banner.png" width="100%" alt="Omar Ayman Ali. AI undergraduate in Cairo. Linux desktop tools and competitive programming."></a>
 
-Second-year **Artificial Intelligence** undergraduate at **National Ain Shams University** (Cairo), focused on **C++20 systems architecture**, **data structures**, **algorithms**, and **competitive programming** (`Itz_Arslan`), alongside backend & tooling work in **Java / PostgreSQL**, **Python**, and **TypeScript**.
+I'm a second-year Artificial Intelligence student at National Ain Shams University. I build tools for my own desktop and studies, mostly in Python, QML and TypeScript, and share them here.
 
-- **Portfolio:** [omar-ayman-ali.github.io](https://omar-ayman-ali.github.io/)
-- **Solved Problems Archive:** [omar-ayman-ali.github.io/archive.html](https://omar-ayman-ali.github.io/archive.html)
-- **Codeforces:** [Itz_Arslan](https://codeforces.com/profile/Itz_Arslan)
-- **LinkedIn:** [linkedin.com/in/omar-ayman-el-sayed](https://www.linkedin.com/in/omar-ayman-el-sayed/)
-- **Email:** [omar.ayman.ali@outlook.com](mailto:omar.ayman.ali@outlook.com)
+**[Portfolio](https://omar-ayman-ali.github.io/)** · **[LinkedIn](https://www.linkedin.com/in/omar-ayman-el-sayed/)** · **[Codeforces](https://codeforces.com/profile/Itz_Arslan)** · **[Email](mailto:omar.ayman.ali@outlook.com)**
 
----
+## Selected work
 
-## Selected Projects
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Omar-Ayman-Ali/omarchy-savesync"><img src="assets/savesync.png" width="100%" alt="SaveSync game library showing sync status for each game"></a>
+<h3><a href="https://github.com/Omar-Ayman-Ali/omarchy-savesync">SaveSync</a></h3>
+Keeps game saves in step between Linux and Windows on a dual-boot PC. It compares files by hash and makes a verified backup before overwriting anything.
+<br><br>
+<code>Python</code> <code>QML</code>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Omar-Ayman-Ali/omarchy-teach"><img src="assets/teach.png" width="100%" alt="Teach whiteboard with a caching diagram and floating toolbar"></a>
+<h3><a href="https://github.com/Omar-Ayman-Ali/omarchy-teach">Teach</a></h3>
+Draw on your screen while presenting, or switch to an infinite whiteboard with 30 shapes, saved boards, and SVG and PNG export.
+<br><br>
+<code>QML</code> <code>JavaScript</code> <code>Python</code>
+</td>
+</tr>
+</table>
 
-| Project | Stack | Summary |
-| :--- | :--- | :--- |
-| [**codeforces-solutions**](https://github.com/Omar-Ayman-Ali/codeforces-solutions) | C++20 | Personal archive of accepted Codeforces, Assiut University sheet, acmASCIS, and IEEE CodeRefine solutions ([searchable live index](https://omar-ayman-ali.github.io/archive.html)). |
-| [**cf-dojo**](https://github.com/Omar-Ayman-Ali/cf-dojo) | Python | Local-first competitive programming coach combining Codeforces submission analysis, daily problem planning, automated stress testing, and CS drills. |
-| [**hospital-management-system-cpp**](https://github.com/Omar-Ayman-Ali/hospital-management-system-cpp) | C++ | Hospital Management System with authentication, appointment scheduling, doctor availability tracking, and persistent storage. |
-| [**Car-renting-system**](https://github.com/Omar-Ayman-Ali/Car-renting-system) | Java, Hibernate, PostgreSQL | Relational car renting management system built with Hibernate ORM and PostgreSQL. |
-| [**vencord-message-manager**](https://github.com/Omar-Ayman-Ali/vencord-message-manager) | TypeScript | Vencord plugin for safe rate-limited mass deletion, closed-DM discovery, background jobs, and offline HTML/ZIP exports. |
-| [**omarchy-phone-lock**](https://github.com/Omar-Ayman-Ali/omarchy-phone-lock) | QML / Linux | Omarchy shell plugin that automatically locks the screen when a paired Bluetooth phone disconnects. |
-| [**omar-ayman-ali.github.io**](https://github.com/Omar-Ayman-Ali/omar-ayman-ali.github.io) | HTML, CSS, JS | Editorial portfolio & live Codeforces/GitHub telemetry dashboard powered by GSAP, Lenis, and GitHub Actions. |
+## Also here
 
----
-
-## Core Focus & Technical Stack
-
-- **Systems & Languages:** `C++20` (templates, STL internals, memory layout, fast I/O), `C`, `Java`, `Python`, `TypeScript`
-- **Data Structures:** Segment Trees (Lazy Propagation), Disjoint Set Union (DSU), Sparse Tables, Treaps, Heavy-Light Decomposition (HLD)
-- **Algorithms:** Dynamic Programming, Graph Algorithms (Tarjan's SCC, 2-SAT, Dinic's Max-Flow / Min-Cut), Number Theory
-- **Backend & Tooling:** Hibernate ORM, PostgreSQL, Git, GitHub Actions, Linux
-
----
-
-## Competitive Programming
-
-- Handle: [**Itz_Arslan**](https://codeforces.com/profile/Itz_Arslan) on Codeforces
-- Active across Codeforces rounds, **Assiut University Training Sheets**, **acmASCIS Level 1**, and **IEEE CodeRefine**
-- Every accepted solution is tracked and filterable by rating, tag, runtime, and source in the [Solved Problems Archive](https://omar-ayman-ali.github.io/archive.html)
+- **[Portfolio](https://github.com/Omar-Ayman-Ali/omar-ayman-ali.github.io)**: my site, with live Codeforces and GitHub activity. No framework and no build step. `JavaScript`
+- **[Message Manager](https://github.com/Omar-Ayman-Ali/vencord-message-manager)**: a Vencord plugin to search, export and clean up your own Discord messages. `TypeScript`
+- **[Phone Lock](https://github.com/Omar-Ayman-Ali/omarchy-phone-lock)**: locks your Omarchy desktop when your Bluetooth phone disconnects. `QML`
