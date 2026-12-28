@@ -16,7 +16,7 @@ Keeps game saves in step between Linux and Windows on a dual-boot PC. It compare
 <code>Python</code> <code>QML</code>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/Omar-Ayman-Ali/omarchy-whiteboard"><img src="assets/omarchy-whiteboard.png" width="100%" alt="omarchy-whiteboard whiteboard with a caching diagram and floating toolbar"></a>
+<a href="https://github.com/Omar-Ayman-Ali/omarchy-whiteboard"><img src="assets/omarchy-whiteboard.png" width="100%" alt="omarchy-whiteboard board with a caching diagram and floating toolbar"></a>
 <h3><a href="https://github.com/Omar-Ayman-Ali/omarchy-whiteboard">omarchy-whiteboard</a></h3>
 Draw on your screen while presenting, or switch to an infinite whiteboard with 30 shapes, saved boards, and SVG and PNG export.
 <br><br>
