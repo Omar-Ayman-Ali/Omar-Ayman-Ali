@@ -9,6 +9,19 @@ I'm a second-year Artificial Intelligence student at National Ain Shams Universi
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://github.com/Omar-Ayman-Ali/download-any-skill"><img src="assets/download-any-skill.png" width="100%" alt="Download Any Skill showing design skills, with one installed"></a>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/Omar-Ayman-Ali/download-any-skill">Download Any Skill</a></h3>
+A desktop app that finds skills for Claude Code, Codex and other coding agents, shows what each one does, and installs it with one click. For Linux, macOS and Windows.
+<br><br>
+<a href="https://github.com/Omar-Ayman-Ali/download-any-skill/releases/latest">Download the latest version</a>
+<br><br>
+<code>Rust</code> <code>TypeScript</code>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://github.com/Omar-Ayman-Ali/omarchy-savesync"><img src="assets/savesync.png" width="100%" alt="SaveSync game library showing sync status for each game"></a>
 <h3><a href="https://github.com/Omar-Ayman-Ali/omarchy-savesync">SaveSync</a></h3>
 Keeps game saves in step between Linux and Windows on a dual-boot PC. It compares files by hash and makes a verified backup before overwriting anything.
