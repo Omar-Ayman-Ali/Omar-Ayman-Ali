@@ -38,6 +38,22 @@ Draw on your screen while presenting, or switch to an infinite whiteboard with 3
 </tr>
 </table>
 
+## Open source contributions
+
+Merged bug fixes in other people's projects, found and written with Claude Code.
+
+| Project | Stars | What changed |
+| --- | --- | --- |
+| [T3 Code](https://github.com/pingdotgg/t3code) | 120k | Agents are no longer told that a preview tab can't be shown when it may still be opening ([#71093](https://github.com/pingdotgg/t3code/pull/71093)) |
+| [Slate](https://github.com/ianstormtaylor/slate) | 31k | Wrapping or splitting a list next to an image no longer crashes the editor ([#6520](https://github.com/ianstormtaylor/slate/pull/6520)) |
+| [jc](https://github.com/kellyjonbrazil/jc) | 8.7k | Network status text with several words or parentheses is read correctly ([#1221](https://github.com/kellyjonbrazil/jc/pull/1221)) |
+| [qsv](https://github.com/dathere/qsv) | 3.9k | Exact search works together with literal search ([#5307](https://github.com/dathere/qsv/pull/5307)), and fixed-width tables keep non-English text intact ([#5308](https://github.com/dathere/qsv/pull/5308)) |
+| [HTMLHint](https://github.com/htmlhint/HTMLHint) | 3.3k | HTML reports are valid when there are no errors, and file names are escaped ([#2043](https://github.com/htmlhint/HTMLHint/pull/2043)) |
+| [pymodbus](https://github.com/pymodbus-dev/pymodbus) | 2.8k | Device identification replies stay within the Modbus size limit ([#3309](https://github.com/pymodbus-dev/pymodbus/pull/3309)) |
+| [ezdxf](https://github.com/mozman/ezdxf) | 1.6k | Mirrored text in CAD drawings leans the right way after stretching ([#1677](https://github.com/mozman/ezdxf/pull/1677)) |
+
+**[All my merged pull requests](https://github.com/search?q=author%3AOmar-Ayman-Ali+is%3Apr+is%3Amerged+-user%3AOmar-Ayman-Ali&type=pullrequests)**
+
 ## Also here
 
 - **[Portfolio](https://github.com/Omar-Ayman-Ali/omar-ayman-ali.github.io)**: my site, with live Codeforces and GitHub activity. No framework and no build step. `JavaScript`
