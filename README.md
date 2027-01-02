@@ -46,9 +46,14 @@ Merged bug fixes in other people's projects, found and written with Claude Code.
 | --- | --- | --- |
 | [T3 Code](https://github.com/pingdotgg/t3code) | 120k | Agents are no longer told that a preview tab can't be shown when it may still be opening ([#71093](https://github.com/pingdotgg/t3code/pull/71093)) |
 | [Slate](https://github.com/ianstormtaylor/slate) | 31k | Wrapping or splitting a list next to an image no longer crashes the editor ([#6520](https://github.com/ianstormtaylor/slate/pull/6520)) |
+| [ImageMagick](https://github.com/ImageMagick/ImageMagick) | 18k | Transparent pixels keep their colors in compressed MIFF images ([#9407](https://github.com/ImageMagick/ImageMagick/pull/9407)) |
+| [gitoxide](https://github.com/GitoxideLabs/gitoxide) | 12k | Merges use the same default diff algorithm as Git ([#3497](https://github.com/GitoxideLabs/gitoxide/pull/3497)) |
 | [jc](https://github.com/kellyjonbrazil/jc) | 8.7k | Network status text with several words or parentheses is read correctly ([#1221](https://github.com/kellyjonbrazil/jc/pull/1221)) |
+| [Rhai](https://github.com/rhaiscript/rhai) | 5.9k | Leaving a loop in the middle of an expression gives the right result in the new VM ([#1342](https://github.com/rhaiscript/rhai/pull/1342)) |
+| [flex](https://github.com/westes/flex) | 4.1k | Combined character classes respect negation ([#1045](https://github.com/westes/flex/pull/1045)), and definitions can end with an escaped space ([#1046](https://github.com/westes/flex/pull/1046)) |
 | [qsv](https://github.com/dathere/qsv) | 3.9k | Exact search works together with literal search ([#5307](https://github.com/dathere/qsv/pull/5307)), and fixed-width tables keep non-English text intact ([#5308](https://github.com/dathere/qsv/pull/5308)) |
-| [HTMLHint](https://github.com/htmlhint/HTMLHint) | 3.3k | HTML reports are valid when there are no errors, and file names are escaped ([#2043](https://github.com/htmlhint/HTMLHint/pull/2043)) |
+| [HTMLHint](https://github.com/htmlhint/HTMLHint) | 3.3k | HTML reports are valid when there are no errors, and file names are escaped ([#2043](https://github.com/htmlhint/HTMLHint/pull/2043)), and SARIF reports link to the right files ([#2044](https://github.com/htmlhint/HTMLHint/pull/2044)) |
+| [Uncrustify](https://github.com/uncrustify/uncrustify) | 3.1k | Macros with a `do` loop without braces can be formatted ([#4885](https://github.com/uncrustify/uncrustify/pull/4885)) |
 | [pymodbus](https://github.com/pymodbus-dev/pymodbus) | 2.8k | Device identification replies stay within the Modbus size limit ([#3309](https://github.com/pymodbus-dev/pymodbus/pull/3309)) |
 | [ezdxf](https://github.com/mozman/ezdxf) | 1.6k | Mirrored text in CAD drawings leans the right way after stretching ([#1677](https://github.com/mozman/ezdxf/pull/1677)) |
 
