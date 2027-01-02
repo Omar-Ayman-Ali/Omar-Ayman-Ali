@@ -56,6 +56,9 @@ Merged bug fixes in other people's projects, found and written with Claude Code.
 | [Uncrustify](https://github.com/uncrustify/uncrustify) | 3.1k | Macros with a `do` loop without braces can be formatted ([#4885](https://github.com/uncrustify/uncrustify/pull/4885)) |
 | [pymodbus](https://github.com/pymodbus-dev/pymodbus) | 2.8k | Device identification replies stay within the Modbus size limit ([#3309](https://github.com/pymodbus-dev/pymodbus/pull/3309)) |
 | [ezdxf](https://github.com/mozman/ezdxf) | 1.6k | Mirrored text in CAD drawings leans the right way after stretching ([#1677](https://github.com/mozman/ezdxf/pull/1677)) |
+| [json-schema-validator](https://github.com/networknt/json-schema-validator) | 1.1k | Schemas in the 2019-09 draft reject extra array items that `contains` used to let through ([#1564](https://github.com/networknt/json-schema-validator/pull/1564)) |
+| [mrab-regex](https://github.com/mrabarnett/mrab-regex) | 613 | Case-insensitive groups no longer miss matches next to case-sensitive sets ([#719](https://github.com/mrabarnett/mrab-regex/pull/719)) or with letters like `ß` ([#720](https://github.com/mrabarnett/mrab-regex/pull/720)) |
+| [docformatter](https://github.com/PyCQA/docformatter) | 601 | Files that end in two identical lines no longer cause a crash ([#536](https://github.com/PyCQA/docformatter/pull/536)) |
 
 **[All my merged pull requests](https://github.com/search?q=author%3AOmar-Ayman-Ali+is%3Apr+is%3Amerged+-user%3AOmar-Ayman-Ali&type=pullrequests)**
 
